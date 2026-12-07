@@ -158,4 +158,4 @@ By combining data analysis, predictive modeling, and interactive visualization, 
 
 ## License
 
-This project is licensed under the **MIT**. See the [LICENSE](LICENSE) file for details.
+This project is licensed under the **MIT**. See the [LICENSE](License) file for details.
